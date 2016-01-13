@@ -10,4 +10,12 @@ $my_api = new SCF();
 **All the functions need to be between these two methods**    
 $my_api->startHTMLRender();  
 //code  
+$my_api->stopHTMLRender();  
+
+**Add Folder and Search Form**  
+$my_api->startHTMLRender();  
+
+$my_api->addFolderForm();
+$my_api->addSearchForm();
+
 $my_api->stopHTMLRender();
