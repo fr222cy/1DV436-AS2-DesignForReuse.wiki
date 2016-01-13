@@ -1,8 +1,8 @@
 
 ### Getting Started
 
-**Require the API**
+**Require the API**  
 require_once(SCF.php);  
 
-**Create an Object of the API**
+**Create an Object of the API**  
 $my_api = new SCF();  
