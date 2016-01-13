@@ -40,7 +40,7 @@ _You can now use the searchform which will be used to loop through the "collecti
 
 $array = $my_api->getFolderContent($currentFolderID);
 
-__getFolderContent() returns all files as objects in the current folder, if no content is found it returns 0__  
+_getFolderContent() returns all files as objects in the current folder, if no content is found it returns 0_ 
 
   
 foreach($array as $item)  
