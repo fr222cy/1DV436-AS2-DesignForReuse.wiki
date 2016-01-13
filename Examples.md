@@ -31,7 +31,7 @@ $my_api->addSearchForm();
 $my_api->stopHTMLRender();  
 
 _A button named "Create Folder" will appear and if it is pressed a new folder will be created in "collections" with
-an uniqueID between 0 and 10000, this folder is now accessable_  
+an uniqueID between 0 and 10000, this folder is now accessable._  
 _You can now use the searchform which will be used to loop through the "collection" folder and find the specific folder._  
 
 
@@ -40,7 +40,7 @@ _You can now use the searchform which will be used to loop through the "collecti
 
 $array = $my_api->getFolderContent($currentFolderID);
 
-_getFolderContent() returns all files as objects in the current folder, if no content is found it returns 0_ 
+_getFolderContent() returns all files as objects in the current folder, if no content is found it returns 0._ 
 
   
 foreach($array as $item)  
@@ -48,4 +48,4 @@ foreach($array as $item)
 echo $item->Name();  
 }  
 
-_Now all the files in the folder will be printed_
+_Now all the files in the folder will be printed._
