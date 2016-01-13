@@ -1,6 +1,9 @@
 
 ### Getting Started
-**Add a new folder named "collections" in the root (next to your index.php**    
+**Add a new folder named "collections" in the root (next to your index.php)**
+
+***
+   
 
 **Require the API**  
 require_once(SCF.php);  
