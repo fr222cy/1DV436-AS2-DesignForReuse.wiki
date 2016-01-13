@@ -1,5 +1,6 @@
 
 ### Getting Started
+**Add a new folder named "collections" in the root (next to your index.php**    
 
 **Require the API**  
 require_once(SCF.php);  
@@ -24,4 +25,6 @@ $my_api->startHTMLRender();
 $my_api->addFolderForm();  
 $my_api->addSearchForm();  
 
-$my_api->stopHTMLRender();
+$my_api->stopHTMLRender();  
+
+__
