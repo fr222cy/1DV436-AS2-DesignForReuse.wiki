@@ -30,6 +30,6 @@ $my_api->addSearchForm();
 
 $my_api->stopHTMLRender();  
 
-_A button with named "Create Folder" will appear and if it is pressed a new folder will be created in "collections" with
+_A button named "Create Folder" will appear and if it is pressed a new folder will be created in "collections" with
 an uniqueID between 0 and 10000, this folder is now accessable_  
-_You can now use the searchform which will be used to loop throw the "collection" folder and find the specific folder._
+_You can now use the searchform which will be used to loop through the "collection" folder and find the specific folder._
