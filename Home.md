@@ -1,2 +1,7 @@
-# API GUIDE
+# API Guide
 
+### Functions
+
+### Examples
+
+### Install
