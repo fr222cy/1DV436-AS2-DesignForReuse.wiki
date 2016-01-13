@@ -45,5 +45,7 @@ _getFolderContent() returns all files as objects in the current folder, if no co
   
 foreach($array as $item)  
 {  
-$item->Name();  
+echo $item->Name();  
 }  
+
+_Now all the files in the folder will be printed_
