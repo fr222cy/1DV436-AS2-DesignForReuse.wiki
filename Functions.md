@@ -50,5 +50,9 @@ If the user has choose a file and pressed submit, the file will be uploaded to t
 
 ### getFolderContent($collectionID)  
 **Parameter : String : $collectionID  
-Return : Array : Array[$itemObject]  
-_Returns an array of all files in the folder which matched the collectionID._
+Return : Array : Array[$itemObject]**  
+_Returns an array of all files in the folder which matched the collectionID._  
+1.**$itemObject->Name()** Gets the Name of the file.  
+2.**$itemObject->CollectionID()** Gets the CollectionID the file belongs to.  
+3.**$itemObject->FolderPosition()** Gets the index of the file in the folder.  
+4.**$itemObject->GetActionButton()** Gets a form with a DownloadButton linked to the file if it is a file, else it is a folder and it gets a form with a OpenButton.
