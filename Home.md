@@ -10,4 +10,4 @@ Examples on how to get started.
 
 
 
-_An API By Filip Rydberg, Kim Nilsson, Mathias Sundin @ Linneuniversitetet
+_An API By Filip Rydberg, Kim Nilsson, Mathias Sundin @ Linneuniversitetet_
