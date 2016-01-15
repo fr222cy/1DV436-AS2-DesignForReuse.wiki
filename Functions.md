@@ -1,13 +1,13 @@
 ## Accessible functions  
 ### startHTMLReader()  
-Parameter: None  
-Void() : echo : "DOCTYPE html"  "html"  "body"  
+**Parameter: None  
+Void() : echo : "DOCTYPE html"  "html"  "body"**  
 ### stopHTMLReader()  
-Parameter: None  
-Void() : echo : "/body"  "/html"  
+**Parameter: None  
+Void() : echo : "/body"  "/html"**  
 ### updateCurrentFolder()  
-Parameter: None  
-Void() : 
+**Parameter: None  
+Void() :** 
 _Checks if three different Posts has happen during the reload_  
 1. **$_POST['fileDelete']** If a user has pressed delete on a file/folder.  
 _The file which has been pressed will be deleted._  
@@ -16,12 +16,12 @@ _The path will change to the folder which has been pressed._
 3. **$_POST['goBack']** If the user has pressed Back in a subfolder.  
 _The path will change to the previous folder._  
 ### startFolderSession($_POST['searchID'])  
-Parameter : String : $_POST['searchID']  
-Void() :  
+**Parameter : String : $_POST['searchID']  
+Void() :**  
 Starts a new session with the searchID as value._  
 ### getSearchInfo()  
-Parameter : None  
-Return : Array[] : ['isMatch' -> boolean,'searchID' -> searchID]  
+**Parameter : None  
+Return : Array[] : ['isMatch' -> boolean,'searchID' -> searchID]**  
 _Gets an array containing a boolean and a searchID, Good too use the first time when there is no Session searchID._  
 ### addFolderForm()  
 **Parameter : None  
