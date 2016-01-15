@@ -25,4 +25,5 @@ Return : Array[] : ['isMatch' -> boolean,'searchID' -> searchID]
 _Gets an array containing a boolean and a searchID, Good too use the first time when there is no Session searchID._  
 ### addFolderForm()  
 Parameter : None  
-Void() : echo : "form action= "$SCF->addFolder()" method = "post"      
+Void() : echo : "form action= "$SCF->addFolder()" method = "post" "  
+"input type="input" placeholder="Search Collection By ID" name="searchID" id="searchID" "      
