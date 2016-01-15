@@ -1,10 +1,10 @@
-## All accessible functions  
+## Accessible functions  
 ### startHTMLReader()  
 Parameter: None  
-Return : String : "DOCTYPE html"  "html"  "body"  
+Void() : echo : "DOCTYPE html"  "html"  "body"  
 ### stopHTMLReader()  
 Parameter: None  
-Return : String : "/body"  "/html"  
+Void() : echo : "/body"  "/html"  
 ### updateCurrentFolder()  
 Parameter: None  
 Void() : 
@@ -25,4 +25,4 @@ Return : Array[] : ['isMatch' -> boolean,'searchID' -> searchID]
 _Gets an array containing a boolean and a searchID, Good too use the first time when there is no Session searchID._  
 ### addFolderForm()  
 Parameter : None  
-void : echo : "form action= "$SCF->addFolder()" method = "post""          
+Void() : echo : "form action= "$SCF->addFolder()" method = "post"      
