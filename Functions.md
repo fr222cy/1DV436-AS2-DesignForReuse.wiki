@@ -39,7 +39,8 @@ Void() : echo : "form action= "$SCF->searchCollection()" method = "post"
   
 _Render a form which calls the unaccessible method "searchCollection()", which search through all the folders with the current $_POST data and sets the $_SESSION['searchID'] if returns true, returns "Folder not found" if false._  
 ### addFileForm($collectionID)  
-**Parameter : String : $collectionID
-Void() : echo : "form action= "$SCF->addFile($collectionID)" method = "post"  
+**Parameter : String : $collectionID  
+Void() : echo :  
+ "form action= "$SCF->addFile($collectionID)" method = "post"  
 "input type="file" name="fileToUpload" id="fileToUpload"  
 "input type="submit" value="Upload" name="fileToUpload" "** 
