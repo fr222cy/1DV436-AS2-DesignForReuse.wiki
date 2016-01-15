@@ -7,7 +7,8 @@ Void() : echo : "DOCTYPE html"  "html"  "body"**
 Void() : echo : "/body"  "/html"**  
 ### updateCurrentFolder()  
 **Parameter: None  
-Void() :** 
+Void() :**       
+   
 _Checks if three different Posts has happen during the reload_  
 1. **$_POST['fileDelete']** If a user has pressed delete on a file/folder.  
 _The file which has been pressed will be deleted._  
