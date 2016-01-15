@@ -46,4 +46,9 @@ Void() : echo :
 "input type="submit" value="Upload" name="fileToUpload" "**  
   
 _Render a form which calls the unaccessible method "addFile()", which requires an CollectionID.  
-If the user has choose a file and pressed submit, the file will be uploaded to the collection that has the specific CollectionID.  
+If the user has choose a file and pressed submit, the file will be uploaded to the collection that has the specific CollectionID._  
+
+### getFolderContent($collectionID)  
+**Parameter : String : $collectionID  
+Return : Array : Array[$itemObject]  
+_Returns an array of all files in the folder which matched the collectionID._
