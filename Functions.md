@@ -57,3 +57,8 @@ _Returns an array of all files in the folder which matched the collectionID._
 3.**$itemObject->FolderPosition()** Gets the index of the file in the folder.  
 4.**$itemObject->GetActionButton()** Gets a form with a DownloadButton linked to the file if it is a file, else it is a folder and it gets a form with a OpenButton.  
 5.**$itemObject->getDeleteButton()** Gets a form that deletes the file/folder if it is pressed.
+###isInChildFolder()  
+**Parameter : None  
+Returns : boolean 
+
+_Returns true if the user is in a Childfolder (ex. Collections/3534/amj35423jfk), else return false._
