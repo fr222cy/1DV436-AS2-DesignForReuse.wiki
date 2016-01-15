@@ -43,4 +43,7 @@ _Render a form which calls the unaccessible method "searchCollection()", which s
 Void() : echo :  
  "form action= "$SCF->addFile($collectionID)" method = "post"  
 "input type="file" name="fileToUpload" id="fileToUpload"  
-"input type="submit" value="Upload" name="fileToUpload" "** 
+"input type="submit" value="Upload" name="fileToUpload" "**  
+  
+_Render a form which calls the unaccessible method "addFile()", which requires an CollectionID.  
+If the user has choose a file and pressed submit, the file will be uploaded to the collection that has the specific CollectionID.  
