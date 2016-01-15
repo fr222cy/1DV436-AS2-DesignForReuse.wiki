@@ -12,4 +12,5 @@ _Checks if three different Posts has happen during the reload_
 1. **$_POST['fileDelete']** If a user has pressed delete on a file/folder.  
 _The file which has been pressed will be deleted._  
 2. **$_POST['openFile']**  If a user has pressed Open on a folder.  
+_The path will change to the folder which has been pressed._    
 3. **$_POST['goBack']** If the user has pressed Back in a subfolder.         
