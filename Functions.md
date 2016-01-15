@@ -61,4 +61,10 @@ _Returns an array of all files in the folder which matched the collectionID._
 **Parameter : None  
 Returns : boolean** 
 
-_Returns true if the user is in a Childfolder (ex. Collections/3534/amj35423jfk), else return false._
+_Returns true if the user is in a Childfolder (ex. Collections/3534/amj35423jfk), else return false._  
+
+### getBackButton()  
+**Parameter : None  
+Void() : echo :  
+"form method="post"  
+"input type="submit" value "<-" name="goBack" id="goBack"
