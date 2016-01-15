@@ -1,5 +1,6 @@
 
-### 8 Step guide for a simple application using SCF.
+### 8 Step guide for a simple application using SCF.  
+
 **1. Add a new folder named "collections" in the root (next to your index.php)**
 
 ***
@@ -81,4 +82,5 @@ if($my_api->isInChildFolder())
 echo $my_api->getBackButton;  
 }  
 
+Are you confused? [See Functions](https://github.com/fr222cy/1DV436-AS2-DesignForReuse/wiki/functions)
   
