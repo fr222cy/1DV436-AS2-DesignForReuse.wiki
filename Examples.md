@@ -40,7 +40,7 @@ _You can now use the searchform which will be used to loop through the "collecti
 
 if($api->getSearchInfo()['isMatch'] || isset($_SESSION['searchID']))  
 {  
-**if the user is in the specific folder, we create a session of the post (ID="searchID")  
+**if the user is in the specific folder, we create a session of the post (ID="searchID")**   
 $api->startFolderSession($_POST['searchID]);  
 
 }  
