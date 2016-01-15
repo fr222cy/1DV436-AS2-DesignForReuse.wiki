@@ -54,16 +54,24 @@ $my_api->addFileForm($collectionID);
   
 _The function addFileForm() requires a collectionID so it knows which collection it should add the file on._
 
-**? Retrieve Content from current folder**  
+***
+
+**8. Retrieve Content from current folder**  
 
 $array = $my_api->getFolderContent($currentFolderID);
 
 _getFolderContent() returns all files as objects in the current folder, if no content is found it returns 0._ 
 
-  
-foreach($array as $item)  
+if($array != 0)  
 {  
-echo $item->Name();  
+  foreach($array as $item)  
+  {  
+    echo $item->Name();  
+  }  
 }  
+  
+ 
 
-_Now all the files in the folder will be printed._
+_Now all the files in the folder will be printed._  
+
+***
