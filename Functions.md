@@ -14,4 +14,8 @@ _The file which has been pressed will be deleted._
 2. **$_POST['openFile']**  If a user has pressed Open on a folder.  
 _The path will change to the folder which has been pressed._    
 3. **$_POST['goBack']** If the user has pressed Back in a subfolder.  
-_The path will change to the previous folder._         
+_The path will change to the previous folder._  
+### startFolderSession($_POST['searchID'])  
+Parameter : String : $_POST['searchID']  
+Void :  
+_Start a new session with the searchID as value._         
