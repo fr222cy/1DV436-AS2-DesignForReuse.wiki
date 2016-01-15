@@ -17,5 +17,8 @@ _The path will change to the folder which has been pressed._
 _The path will change to the previous folder._  
 ### startFolderSession($_POST['searchID'])  
 Parameter : String : $_POST['searchID']  
-Void :  
-Starts a new session with the searchID as value._         
+Void() :  
+Starts a new session with the searchID as value._  
+### getSearchInfo()  
+Parameter : None  
+Return : Object : [bool, searchID]        
