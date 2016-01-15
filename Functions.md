@@ -59,6 +59,6 @@ _Returns an array of all files in the folder which matched the collectionID._
 5.**$itemObject->getDeleteButton()** Gets a form that deletes the file/folder if it is pressed.
 ###isInChildFolder()  
 **Parameter : None  
-Returns : boolean 
+Returns : boolean** 
 
 _Returns true if the user is in a Childfolder (ex. Collections/3534/amj35423jfk), else return false._
