@@ -5,7 +5,8 @@
 ***
    
 
-**2. Require the API**  
+**2. Start session & Require the API**  
+session_start();  
 require_once(SCF.php);  
 
 ***
