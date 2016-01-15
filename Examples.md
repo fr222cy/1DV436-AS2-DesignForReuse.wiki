@@ -38,12 +38,9 @@ _On each post the updateCurrentFolder() function is called, It checks for differ
 ***
 **6. Now we need to check if a user has searches for a valid folder**  
 
-if($my_api->getSearchInfo()['isMatch'] || isset($_SESSION['searchID']))  
-{  
+if($my_api->getSearchInfo()['isMatch'] || isset($_SESSION['searchID'])){  
 **if the user is in the specific folder, we create a session of the post (ID="searchID")**   
-$my_api->startFolderSession($_POST['searchID]);  
-
-}  
+$my_api->startFolderSession($_POST['searchID]);}  
 
 ***
 
@@ -62,12 +59,9 @@ $array = $my_api->getFolderContent($currentFolderID);
 
 _getFolderContent() returns all files as objects in the current folder, if no content is found it returns 0._ 
 
-if($array != 0)  
-{  
-  foreach($array as $item)  
-  {  
-    echo $item->Name();  
-  }  
+if($array != 0){  
+foreach($array as $item){    
+echo $item->Name();}  
 }  
   
  
