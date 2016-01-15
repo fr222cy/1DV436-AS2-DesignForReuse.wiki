@@ -77,3 +77,12 @@ _Now all the files in the folder will be printed._
 ***  
 **9.(Optional) Add a back-button**  
   
+$my_api->startFolderSession($_POST['searchID']);  
+  
+**Check if we are in a childfolder**  
+if($my_api->isInChildFolder())  
+{  
+echo $my_api->getBackButton;  
+}  
+
+  
