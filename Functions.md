@@ -21,5 +21,5 @@ Void() :
 Starts a new session with the searchID as value._  
 ### getSearchInfo()  
 Parameter : None  
-Return : Array[] : ['isMatch' -> bool,'searchID' -> searchID]  
-        
+Return : Array[] : ['isMatch' -> boolean,'searchID' -> searchID]  
+_Gets an array containing a boolean and a searchID, Good too use the first time when there is no Session searchID_         
