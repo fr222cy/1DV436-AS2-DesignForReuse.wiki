@@ -22,4 +22,7 @@ Starts a new session with the searchID as value._
 ### getSearchInfo()  
 Parameter : None  
 Return : Array[] : ['isMatch' -> boolean,'searchID' -> searchID]  
-_Gets an array containing a boolean and a searchID, Good too use the first time when there is no Session searchID_         
+_Gets an array containing a boolean and a searchID, Good too use the first time when there is no Session searchID._  
+### addFolderForm()  
+Parameter : None  
+void : echo : "form action= "$SCF->addFolder()" method = "post""          
