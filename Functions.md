@@ -26,7 +26,12 @@ _Gets an array containing a boolean and a searchID, Good too use the first time 
 ### addFolderForm()  
 Parameter : None  
 Void() : echo : "form action= "$SCF->addFolder()" method = "post" "  
-"input type="input" placeholder="Search Collection By ID" name="searchID" id="searchID" "  
-"input type="submit" value="Search Collection" name="searchCollection" id="searchCollection" "  
+"input type="input" value="Create Folder" name="createFolder" id="createFolder" "  
+  
 _Render a form which calls the unaccessible method "addfolder()", which generates a random number between 0-10000
-and saves it in the "collections" folder, if the user is in a created folder, the folder will be created in that folder._      
+and saves it in the "collections" folder, if the user is in a created folder, the folder will be created in that folder._  
+### addSearchForm()
+Parameter : None  
+Void() : echo : "form action= "$SCF->searchCollection()" method = "post" "  
+"input type="input" placeholder="Search Collection By ID" name="searchID" id="searchID" "  
+"input type="submit" value="Search Collection" name="searchCollection" id="searchCollection" "       
