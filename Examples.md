@@ -1,5 +1,5 @@
 
-### Getting Started
+### 8 Step guide for a simple application using SCF.
 **1. Add a new folder named "collections" in the root (next to your index.php)**
 
 ***
