@@ -35,4 +35,6 @@ and saves it in the "collections" folder, if the user is in a created folder, th
 **Parameter : None  
 Void() : echo : "form action= "$SCF->searchCollection()" method = "post"   
 "input type="input" placeholder="Search Collection By ID" name="searchID" id="searchID"    
-"input type="submit" value="Search Collection" name="searchCollection" id="searchCollection" "**     
+"input type="submit" value="Search Collection" name="searchCollection" id="searchCollection" "**  
+  
+_Render a form which calls the unaccessible method "searchCollection()", which search through all the folders with the current $_POST data and sets a session if returns true.
