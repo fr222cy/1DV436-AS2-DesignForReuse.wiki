@@ -28,7 +28,8 @@ $my_api->startHTMLRender();
 
 $my_api->addFolderForm();  
 $my_api->addSearchForm();  
-$my_api->updateCurrentFolder();  
+$my_api->updateCurrentFolder();
+    
 $my_api->stopHTMLRender();  
 
 _A button named "Create Folder" will appear and if it is pressed a new folder will be created in "collections" with
