@@ -26,4 +26,5 @@ _Gets an array containing a boolean and a searchID, Good too use the first time 
 ### addFolderForm()  
 Parameter : None  
 Void() : echo : "form action= "$SCF->addFolder()" method = "post" "  
-"input type="input" placeholder="Search Collection By ID" name="searchID" id="searchID" "      
+"input type="input" placeholder="Search Collection By ID" name="searchID" id="searchID" "  
+"input type="submit" value="Search Collection" name="searchCollection" id="searchCollection" "      
