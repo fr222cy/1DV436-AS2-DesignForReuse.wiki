@@ -67,4 +67,6 @@ _Returns true if the user is in a Childfolder (ex. Collections/3534/amj35423jfk)
 **Parameter : None  
 Void() : echo :  
 "form method="post"  
-"input type="submit" value "<-" name="goBack" id="goBack"
+"input type="submit" value "<-" name="goBack" id="goBack"**  
+
+_Renders a backbutton that enables the user to step back into previous folders._
