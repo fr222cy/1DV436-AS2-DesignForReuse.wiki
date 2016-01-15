@@ -18,4 +18,4 @@ _The path will change to the previous folder._
 ### startFolderSession($_POST['searchID'])  
 Parameter : String : $_POST['searchID']  
 Void :  
-Start a new session with the searchID as value._         
+Starts a new session with the searchID as value._         
