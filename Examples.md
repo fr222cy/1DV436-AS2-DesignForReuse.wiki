@@ -8,7 +8,7 @@
 
 **2. Start session & Require the API**  
 session_start();  
-require_once(SCF.php);  
+require_once(path../SCF/SCF.php);  
 
 ***
 
